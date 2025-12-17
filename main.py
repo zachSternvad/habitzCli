@@ -1,3 +1,12 @@
+import os
+
+class Colors:
+    GREEN = "\033[92m"
+    RESET = "\033[0m"
+
+COMPLETED_FILE = "completed_items.txt"
+UNCOMPLETED_FILE = "items.txt"
+
 # Greeting and main function
 def main():
     print("---Daily Habits---")  
